@@ -4,7 +4,7 @@
 <title>Job Application Form</title>
 
 <style>
-<link rel="stylesheet" href="css/userStyle.css">
+
 
 * {
     margin: 0;
